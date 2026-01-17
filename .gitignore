@@ -1,0 +1,39 @@
+# ======================
+# Unity
+# ======================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+
+# MemoryCaptures can get extremely large
+[Mm]emoryCaptures/
+
+# Recordings
+[Rr]ecordings/
+
+# ======================
+# Visual Studio / Rider
+# ======================
+
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# ======================
+# OS
+# ======================
+
+.DS_Store
+Thumbs.db
